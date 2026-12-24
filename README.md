@@ -43,7 +43,7 @@ Final-year AI & Data Science engineering student (2027) interested in applied AI
 
 ## Technologies
 
-<img src="./assets/tech-stack.svg" alt="Animated technology stack: Python, scikit-learn, MLflow, Gymnasium, LangGraph; FastAPI, PostgreSQL, pgvector, SQL, REST APIs; React, TypeScript; AWS, Docker, Git, GitHub Actions and pytest." width="100%"/>
+<img src="./assets/technology-icons.svg" alt="Animated technology stack: Python, scikit-learn, MLflow, Gymnasium, LangGraph; FastAPI, PostgreSQL, pgvector, SQL, REST APIs; React, TypeScript; AWS, Docker, Git, GitHub Actions and pytest." width="100%"/>
 
 ## Community
 
