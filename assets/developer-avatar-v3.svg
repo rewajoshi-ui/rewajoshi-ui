@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="246" viewBox="0 0 960 246" role="img" aria-labelledby="t d">
-  <title id="t">Rewa Joshi — AI, MLOps, Cloud and Backend</title>
+  <title id="t">Rewa Joshi — AI, Cloud, Backend and MLOps</title>
   <desc id="d">A dark navy portfolio banner with a stylized animated developer avatar at a laptop, teal accents, and the name Rewa Joshi.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111b2d"/><stop offset="1" stop-color="#08111e"/></linearGradient>
@@ -28,7 +28,7 @@
     <circle cx="758" cy="140" r="210" fill="url(#glow)"/>
     <path d="M30 19H136 M824 227H930" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/>
     <text x="39" y="113" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.7" fill="#f4f7fe">Rewa Joshi</text>
-    <text x="43" y="158" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" fill="#c3d0e5">AI · MLOps · Cloud · Backend</text>
+    <text x="43" y="158" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" fill="#c3d0e5">AI · Cloud · Backend · MLOps</text>
     <!-- Stylized developer avatar; vector shapes and local animation only. -->
     <g font-family="ui-monospace, Consolas, monospace">
       <circle cx="745" cy="121" r="108" fill="#131f38" stroke="#91a9ff" stroke-opacity=".25"/>
