@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/developer-avatar.svg" alt="Animated developer avatar | Rewa Joshi | AI & Data Science" width="100%"/>
+  <img src="./assets/developer-avatar-v2.svg" alt="Animated developer avatar | Rewa Joshi | AI, Machine Learning, Cloud, Backend and MLOps" width="100%"/>
 </div>
 
 Final-year AI & Data Science engineering student (2027) interested in applied AI, backend engineering and reliable software systems. I enjoy projects where I can test behavior, measure trade-offs, and turn a working idea into something demonstrable.
