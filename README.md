@@ -54,8 +54,10 @@ Final-year AI & Data Science engineering student (2027) interested in applied AI
 
 AWS student builder community experience · Meta OpenEnv hackathon finalist · Infosys Codex hackathon team project
 
-## Activity
+## Contribution pulse
 
-My GitHub contribution calendar and recent work are shown below on the profile. Project repositories contain setup instructions, tests and limitations where applicable.
+<img src="./assets/activity.svg" alt="GitHub contribution heatmap snapshot on 24 December 2026: 74 contributions" width="100%"/>
+
+An animated, dated snapshot of the public GitHub calendar (24 December 2026). The live contribution calendar below shows the current activity.
 
 <p align="center"><a href="https://github.com/rewajoshi-ui?tab=repositories">All repositories</a> · <a href="https://www.linkedin.com/in/rewajoshi310/">Connect on LinkedIn</a></p>
